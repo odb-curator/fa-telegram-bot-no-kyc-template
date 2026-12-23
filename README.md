@@ -2,12 +2,30 @@
 
 # قالب آماده ربات تلگرام پایتون (`aiogram` v3) + `n8n` بدون کوکی، بدون خطای 429 و بدون کارت ارزی
 
-یک قالب آماده (Template Repository) برای توسعه‌دهندگان ایرانی و فارسی‌زبان جهت ساخت ربات تلگرام استخراج زیرنویس و محتوای **YouTube، TikTok، Douyin، Instagram، LinkedIn، Reddit و X** بدون نیاز به نگهداری کوکی، سرور GPU یا کارت بانکی بین‌المللی.
+یک قالب آماده (Template Repository) برای توسعه‌دهندگان ایرانی و فارسی‌زبان جهت ساخت ربات تلگرام استخراج زیرنویس و محتوای **YouTube، TikTok، Douyin، Instagram، LinkedIn، Reddit، X، 1688 (`alibaba1688`) و Indeed** بدون نیاز به نگهداری کوکی، سرور GPU یا کارت بانکی بین‌المللی.
 
 - **دور زدن دائمی خطای 429 و بن شدن IP** : کلاینت ناهمگام `httpx` با مدیریت خودکار `Retry-After` و کش ۴ ساعته SQLite (کاهش ۶۵ تا ۷۵ درصدی مصرف API).
-- **بدون نیاز به کارت ارزی و احراز هویت پیچیده (No-KYC)** : پرداخت کاملاً مصرفی (Pay-as-you-go) به دلار آمریکا (شامل پرداخت با **تتر USDT**)، `$0/ماه` اشتراک ثابت و **سقف مصرف دلاری سخت برای هر کلید API (Per-Key USD Hard Cap)**.
-- **شروع مستقیم (۱۴۵ پلتفرم · ۱,۲۷۴ اندپوینت · ۱۷ ابزار جستجوی AI و ۹۴ قابلیت Search & SEO · بدون اشتراک ماهانه)** : [دریافت کلید API در everyinfra.com/app](https://everyinfra.com/app?ref=c2-gh-fa-tpl-b1&ui_locales=en) · MCP آماده: `https://api.everyinfra.com/mcp/all` · اسکیل VoC برای ChatGPT for Marketing: [`marketing-voc-research`](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/marketing-voc-research)
+- **بدون نیاز به کارت ارزی و احراز هویت پیچیده (No-KYC)** : پرداخت کاملاً مصرفی (Pay-as-you-go) به دلار آمریکا (شامل پرداخت با **تتر USDT**)، `$0/ماه` اشتراک ثابت، **سقف مصرف دلاری سخت برای هر کلید API (Per-Key USD Hard Cap)** و سیاست شفاف **`Failed synchronous calls are not charged`**.
+- **شروع مستقیم (۱۴۵ پلتفرم · ۱,۲۷۴ اندپوینت در ۱۰ دسته‌بندی شامل دسته جدید `Jobs & hiring` · ۱۷ ابزار جستجوی AI روی `/api/v1/search` و ۹۴ قابلیت Search & SEO روی `/market/search-seo`)** : [دریافت کلید API در everyinfra.com/app](https://everyinfra.com/app?ref=c2-gh-fa-tpl-b1&ui_locales=en) · راهنمای احراز هویت ایجنت‌ها: [`everyinfra.com/auth.md`](https://everyinfra.com/auth.md) · MCP آماده: `https://api.everyinfra.com/mcp/all`
 - **تست فوری خروجی JSON بدون ثبت‌نام (۵ ثانیه)** : [@SocialJsonBot در تلگرام](https://t.me/SocialJsonBot?start=c2-gh-fa-tpl-b1)
+
+## فراخوانی مستقیم API (با پیشوند الزامی `/api` و راهنمای خودکار `401`)
+
+```bash
+# 1) استخراج داده شبکه‌های اجتماعی، زیرنویس، 1688 (slug دقیق: alibaba1688) و مشاغل (Indeed/Eventbrite)
+curl -X POST https://api.everyinfra.com/api/v1/social \
+  -H "Authorization: Bearer $EVERYINFRA_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"action":"youtube.transcript","params":{"url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ"}}'
+
+# 2) ۱۷ ابزار جستجوی هوشمند وب و خواندن تمیز صفحات (/api/v1/search)
+curl -X POST https://api.everyinfra.com/api/v1/search \
+  -H "Authorization: Bearer $EVERYINFRA_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"tool":"web","query":"aiogram v3 telegram bot youtube transcript"}'
+```
+
+> اگر درخواست را بدون هدر `Authorization` بفرستید، گیت‌وی پاسخ ساختاری `HTTP 401` همراه با لینک مستقیم `https://everyinfra.com/auth.md` برمی‌گرداند و هیچ هزینه‌ای کسر نمی‌شود.
 
 ## ابزارهای رایگان استخراج زیرنویس در مرورگر (بدون ثبت‌نام)
 
@@ -25,7 +43,7 @@
 | **X (Twitter) / Facebook زیرنویس ویدیو** | `twitter.video_transcript`, `facebook.post_transcript` | `$0.96 / 1K` |
 | **Youku زیرنویس (Async)** | `youku.transcript` | `$2.78 / 1K` |
 | **تبدیل گفتار به متن (ASR) ویدیوهای بلند بدون زیرنویس** | محاسبه دقیقه‌ای فقط در صورت نبود زیرنویس بومی | `$2.50 / 1,000 min` |
-| **Instagram Reels / Stories / پروفایل** | `instagram.*` بدون نیاز به لاگین یا کوکی | از `$0.56` تا `$1.50 / 1K` |
+| **Instagram / 1688 (`alibaba1688`) / Indeed / Eventbrite** | `instagram.*`, `alibaba1688.search`, `indeed.*`, `eventbrite.*` | از `$0.56` تا `$2.78 / 1K` |
 
 ## فایل‌های موجود در این قالب
 
@@ -41,13 +59,14 @@ git clone https://github.com/odb-curator/fa-telegram-bot-no-kyc-template.git
 cd fa-telegram-bot-no-kyc-template
 pip install -r requirements.txt
 cp .env.example .env
-# مقادیر TELEGRAM_BOT_TOKEN و EVERYINFRA_API_KEY را در .env قرار دهید
+# دریافت کلید API: https://everyinfra.com/app?ref=c2-gh-fa-tpl-b1&ui_locales=en (راهنما: https://everyinfra.com/auth.md)
 python aiogram_no_cookie_bot.py
 ```
 
-## لینک‌های مستندات مستقیم (۱۴۵ پلتفرم و ۱,۲۷۴ اندپوینت روی یک کلید API)
+## لینک‌های مستندات مستقیم (۱۴۵ پلتفرم · ۱,۲۷۴ اندپوینت · ۱۰ دسته‌بندی روی یک کلید API)
 
-- [YouTube API](https://everyinfra.com/en/youtube-api?ref=c2-gh-fa-tpl-b1) · [TikTok API](https://everyinfra.com/en/tiktok-api?ref=c2-gh-fa-tpl-b1) · [Douyin API](https://everyinfra.com/en/douyin-api?ref=c2-gh-fa-tpl-b1)
+- [دریافت کلید API در /app](https://everyinfra.com/app?ref=c2-gh-fa-tpl-b1&ui_locales=en) · [راهنمای ایجنت‌ها (auth.md)](https://everyinfra.com/auth.md)
+- [YouTube API](https://everyinfra.com/en/youtube-api?ref=c2-gh-fa-tpl-b1) · [TikTok API](https://everyinfra.com/en/tiktok-api?ref=c2-gh-fa-tpl-b1) · [Douyin API](https://everyinfra.com/en/douyin-api?ref=c2-gh-fa-tpl-b1) · [Indeed API](https://everyinfra.com/en/indeed-api?ref=c2-gh-fa-tpl-b1)
 - [مستندات کامل توسعه‌دهندگان EveryInfra](https://everyinfra.com/en/docs?ref=c2-gh-fa-tpl-b1) · [جدول قیمت دلاری](https://everyinfra.com/en/pricing?ref=c2-gh-fa-tpl-b1)
 - [تست زنده JSON در تلگرام: @SocialJsonBot](https://t.me/SocialJsonBot?start=c2-gh-fa-tpl-b1)
 
