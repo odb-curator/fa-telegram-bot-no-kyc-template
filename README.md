@@ -6,6 +6,7 @@
 
 - **دور زدن دائمی خطای 429 و بن شدن IP** : کلاینت ناهمگام `httpx` با مدیریت خودکار `Retry-After` و کش ۴ ساعته SQLite (کاهش ۶۵ تا ۷۵ درصدی مصرف API).
 - **بدون نیاز به کارت ارزی و احراز هویت پیچیده (No-KYC)** : پرداخت کاملاً مصرفی (Pay-as-you-go) به دلار آمریکا (شامل پرداخت با **تتر USDT**)، `$0/ماه` اشتراک ثابت، **سقف مصرف دلاری سخت برای هر کلید API (Per-Key USD Hard Cap)** و سیاست شفاف **`Failed synchronous calls are not charged`**.
+- **⚡ بدون ثبت‌نام — پرداخت مستقیم `$10` (تتر USDT / رمزارز) و دریافت فوری کلید API ظرف چند ثانیه** : **[everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=c2-pf-gh-fa)** (بدون کارت بانکی خارجی و بدون KYC · راهنما: [everyinfra.com/auth.md](https://everyinfra.com/auth.md))
 - **شروع مستقیم (۱۵۶ پلتفرم · ۱,۵۹۵ اندپوینت در ۱۱ دسته‌بندی شامل `Jobs & hiring` و `Business & government` · ۱۷ ابزار جستجوی AI روی `/api/v1/search` و ۹۴ قابلیت Search & SEO روی `/market/search-seo`)** : [دریافت کلید API در everyinfra.com/app](https://everyinfra.com/app?ref=c2-gh-fa-tpl-b1&ui_locales=en) · راهنمای احراز هویت ایجنت‌ها: [`everyinfra.com/auth.md`](https://everyinfra.com/auth.md) · MCP آماده: `https://api.everyinfra.com/mcp/all`
 - **تست فوری خروجی JSON بدون ثبت‌نام (۵ ثانیه)** : [@SocialJsonBot در تلگرام](https://t.me/SocialJsonBot?start=c2-gh-fa-tpl-b1)
 
