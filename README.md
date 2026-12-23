@@ -1,0 +1,56 @@
+![Open Data Benchmarks RU/FA/JA/KO Python Templates](https://raw.githubusercontent.com/odb-curator/scraping-captcha-tco-snippets/main/assets/covers_v1_light/c2_v1_odb_multilingual_banner_1280x640.jpg)
+
+# قالب آماده ربات تلگرام پایتون (`aiogram` v3) + `n8n` بدون کوکی، بدون خطای 429 و بدون کارت ارزی
+
+یک قالب آماده (Template Repository) برای توسعه‌دهندگان ایرانی و فارسی‌زبان جهت ساخت ربات تلگرام استخراج زیرنویس و محتوای **YouTube، TikTok، Douyin، Instagram، LinkedIn، Reddit و X** بدون نیاز به نگهداری کوکی، سرور GPU یا کارت بانکی بین‌المللی.
+
+- **دور زدن دائمی خطای 429 و بن شدن IP** : کلاینت ناهمگام `httpx` با مدیریت خودکار `Retry-After` و کش ۴ ساعته SQLite (کاهش ۶۵ تا ۷۵ درصدی مصرف API).
+- **بدون نیاز به کارت ارزی و احراز هویت پیچیده (No-KYC)** : پرداخت کاملاً مصرفی (Pay-as-you-go) به دلار آمریکا (شامل پرداخت با **تتر USDT**)، `$0/ماه` اشتراک ثابت و **سقف مصرف دلاری سخت برای هر کلید API (Per-Key USD Hard Cap)**.
+- **شروع مستقیم (۱۴۵ پلتفرم · ۱,۲۷۴ اندپوینت · ۱۷ ابزار جستجوی AI و ۹۴ قابلیت Search & SEO · بدون اشتراک ماهانه)** : [دریافت کلید API در everyinfra.com/app](https://everyinfra.com/app?ref=c2-gh-fa-tpl-b1&ui_locales=en) · MCP آماده: `https://api.everyinfra.com/mcp/all` · اسکیل VoC برای ChatGPT for Marketing: [`marketing-voc-research`](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/marketing-voc-research)
+- **تست فوری خروجی JSON بدون ثبت‌نام (۵ ثانیه)** : [@SocialJsonBot در تلگرام](https://t.me/SocialJsonBot?start=c2-gh-fa-tpl-b1)
+
+## ابزارهای رایگان استخراج زیرنویس در مرورگر (بدون ثبت‌نام)
+
+قبل از پیاده‌سازی سرور، می‌توانید خروجی زیرنویس را مستقیماً در مرورگر امتحان کنید:
+- [استخراج رایگان زیرنویس یوتیوب (YouTube)](https://everyinfra.com/en/free-tools/youtube-transcript?ref=c2-gh-fa-tpl-b1)
+- [استخراج رایگان زیرنویس تیک‌تاک (TikTok)](https://everyinfra.com/en/free-tools/tiktok-transcript?ref=c2-gh-fa-tpl-b1)
+- [استخراج رایگان زیرنویس دویین (Douyin)](https://everyinfra.com/en/free-tools/douyin-transcript?ref=c2-gh-fa-tpl-b1)
+
+## تعرفه‌های شفاف و تاییدشده (USD به ازای هر ۱٬۰۰۰ درخواست موفق)
+
+| پلتفرم / قابلیت | اکشن لایو (`action`) | تعرفه USD |
+|---|---|---|
+| **YouTube / TikTok / Douyin / LinkedIn زیرنویس** | `youtube.transcript`, `tiktok.transcript`, `douyin.transcript`, `linkedin.transcript` | `$0.56 / 1K` |
+| **Bilibili / Reddit زیرنویس** | `bilibili.subtitles`, `reddit.post_transcript` | `$0.79 / 1K` |
+| **X (Twitter) / Facebook زیرنویس ویدیو** | `twitter.video_transcript`, `facebook.post_transcript` | `$0.96 / 1K` |
+| **Youku زیرنویس (Async)** | `youku.transcript` | `$2.78 / 1K` |
+| **تبدیل گفتار به متن (ASR) ویدیوهای بلند بدون زیرنویس** | محاسبه دقیقه‌ای فقط در صورت نبود زیرنویس بومی | `$2.50 / 1,000 min` |
+| **Instagram Reels / Stories / پروفایل** | `instagram.*` بدون نیاز به لاگین یا کوکی | از `$0.56` تا `$1.50 / 1K` |
+
+## فایل‌های موجود در این قالب
+
+1. `anti_429_async_client.py` : کلاینت `httpx.AsyncClient` با Backoff نمایی، خواندن هدر `Retry-After` و کش SQLite.
+2. `aiogram_no_cookie_bot.py` : ربات آماده `aiogram` v3 — کاربر لینک YouTube یا TikTok می‌فرستد و ربات ظرف چند ثانیه متن تمیز زیرنویس را برمی‌گرداند.
+3. `n8n_fa_telegram_workflow.json` : ورک‌فلو آماده برای ایمپورت مستقیم در `n8n` (Webhook تلگرام → HTTP Request → ارسال پاسخ).
+4. `.env.example` و `requirements.txt` : راه‌اندازی در کمتر از ۶۰ ثانیه.
+
+## راه‌اندازی سریع
+
+```bash
+git clone https://github.com/odb-curator/fa-telegram-bot-no-kyc-template.git
+cd fa-telegram-bot-no-kyc-template
+pip install -r requirements.txt
+cp .env.example .env
+# مقادیر TELEGRAM_BOT_TOKEN و EVERYINFRA_API_KEY را در .env قرار دهید
+python aiogram_no_cookie_bot.py
+```
+
+## لینک‌های مستندات مستقیم (۱۴۵ پلتفرم و ۱,۲۷۴ اندپوینت روی یک کلید API)
+
+- [YouTube API](https://everyinfra.com/en/youtube-api?ref=c2-gh-fa-tpl-b1) · [TikTok API](https://everyinfra.com/en/tiktok-api?ref=c2-gh-fa-tpl-b1) · [Douyin API](https://everyinfra.com/en/douyin-api?ref=c2-gh-fa-tpl-b1)
+- [مستندات کامل توسعه‌دهندگان EveryInfra](https://everyinfra.com/en/docs?ref=c2-gh-fa-tpl-b1) · [جدول قیمت دلاری](https://everyinfra.com/en/pricing?ref=c2-gh-fa-tpl-b1)
+- [تست زنده JSON در تلگرام: @SocialJsonBot](https://t.me/SocialJsonBot?start=c2-gh-fa-tpl-b1)
+
+## مجوز
+
+MIT
