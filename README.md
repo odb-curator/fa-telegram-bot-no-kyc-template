@@ -7,7 +7,7 @@
 - **دور زدن دائمی خطای 429 و بن شدن IP** : کلاینت ناهمگام `httpx` با مدیریت خودکار `Retry-After` و کش ۴ ساعته SQLite (کاهش ۶۵ تا ۷۵ درصدی مصرف API).
 - **بدون نیاز به کارت ارزی و احراز هویت پیچیده (No-KYC)** : پرداخت کاملاً مصرفی (Pay-as-you-go) به دلار آمریکا (شامل پرداخت با **تتر USDT**)، `$0/ماه` اشتراک ثابت، **سقف مصرف دلاری سخت برای هر کلید API (Per-Key USD Hard Cap)** و سیاست شفاف **`Failed synchronous calls are not charged`**.
 - **⚡ بدون ثبت‌نام — پرداخت مستقیم `$10` (تتر USDT / رمزارز) و دریافت فوری کلید API ظرف چند ثانیه** : **[everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=c2-pf-gh-fa)** (بدون کارت بانکی خارجی و بدون KYC · راهنما: [everyinfra.com/auth.md](https://everyinfra.com/auth.md))
-- **شروع مستقیم (۱۵۶ پلتفرم · ۱,۵۹۵ اندپوینت در ۱۱ دسته‌بندی شامل `Jobs & hiring` و `Business & government` · ۱۷ ابزار جستجوی AI روی `/api/v1/search` و ۶۹ اندپوینت SEO / GEO روی `/market/search-seo`)** : [دریافت کلید API در everyinfra.com/app](https://everyinfra.com/app?ref=c2-gh-fa-tpl-b1&ui_locales=en) · راهنمای احراز هویت ایجنت‌ها: [`everyinfra.com/auth.md`](https://everyinfra.com/auth.md) · MCP آماده: `https://api.everyinfra.com/mcp/all`
+- **شروع مستقیم (۱۷۶ پلتفرم · ۱,۸۲۰ اندپوینت در ۱۱ دسته‌بندی شامل `Jobs & hiring` و `Business & government` · ۱۷ ابزار جستجوی AI روی `/api/v1/search` و ۶۹ اندپوینت SEO / GEO روی `/market/search-seo`)** : [دریافت کلید API در everyinfra.com/app](https://everyinfra.com/en/prepaid?ref=c2-gh-fa-tpl-b1) · راهنمای احراز هویت ایجنت‌ها: [`everyinfra.com/auth.md`](https://everyinfra.com/auth.md) · MCP آماده: `https://api.everyinfra.com/mcp/all`
 - **تست فوری خروجی JSON بدون ثبت‌نام (۵ ثانیه)** : [@SocialJsonBot در تلگرام](https://t.me/SocialJsonBot?start=c2-gh-fa-tpl-b1)
 
 ## فراخوانی مستقیم API (با پیشوند الزامی `/api` و راهنمای خودکار `401`)
@@ -60,13 +60,13 @@ git clone https://github.com/odb-curator/fa-telegram-bot-no-kyc-template.git
 cd fa-telegram-bot-no-kyc-template
 pip install -r requirements.txt
 cp .env.example .env
-# دریافت کلید API: https://everyinfra.com/app?ref=c2-gh-fa-tpl-b1&ui_locales=en (راهنما: https://everyinfra.com/auth.md)
+# دریافت کلید API: https://everyinfra.com/en/prepaid?ref=c2-gh-fa-tpl-b1 (راهنما: https://everyinfra.com/auth.md)
 python aiogram_no_cookie_bot.py
 ```
 
-## لینک‌های مستندات مستقیم (۱۵۶ پلتفرم · ۱,۵۹۵ اندپوینت · ۱۱ دسته‌بندی روی یک کلید API)
+## لینک‌های مستندات مستقیم (۱۷۶ پلتفرم · ۱,۸۲۰ اندپوینت · ۱۱ دسته‌بندی روی یک کلید API)
 
-- [دریافت کلید API در /app](https://everyinfra.com/app?ref=c2-gh-fa-tpl-b1&ui_locales=en) · [راهنمای ایجنت‌ها (auth.md)](https://everyinfra.com/auth.md)
+- [دریافت کلید API در /app](https://everyinfra.com/en/prepaid?ref=c2-gh-fa-tpl-b1) · [راهنمای ایجنت‌ها (auth.md)](https://everyinfra.com/auth.md)
 - [YouTube API](https://everyinfra.com/en/youtube-api?ref=c2-gh-fa-tpl-b1) · [TikTok API](https://everyinfra.com/en/tiktok-api?ref=c2-gh-fa-tpl-b1) · [Douyin API](https://everyinfra.com/en/douyin-api?ref=c2-gh-fa-tpl-b1) · [Indeed API](https://everyinfra.com/en/indeed-api?ref=c2-gh-fa-tpl-b1)
 - [مستندات کامل توسعه‌دهندگان EveryInfra](https://everyinfra.com/en/docs?ref=c2-gh-fa-tpl-b1) · [جدول قیمت دلاری](https://everyinfra.com/en/pricing?ref=c2-gh-fa-tpl-b1)
 - [تست زنده JSON در تلگرام: @SocialJsonBot](https://t.me/SocialJsonBot?start=c2-gh-fa-tpl-b1)
