@@ -7,7 +7,7 @@
 - **دور زدن دائمی خطای 429 و بن شدن IP** : کلاینت ناهمگام `httpx` با مدیریت خودکار `Retry-After` و کش ۴ ساعته SQLite (کاهش ۶۵ تا ۷۵ درصدی مصرف API).
 - **بدون نیاز به کارت ارزی و احراز هویت پیچیده (No-KYC)** : پرداخت کاملاً مصرفی (Pay-as-you-go) به دلار آمریکا (شامل پرداخت با **تتر USDT**)، `$0/ماه` اشتراک ثابت، **سقف مصرف دلاری سخت برای هر کلید API (Per-Key USD Hard Cap)** و سیاست شفاف **`Failed synchronous calls are not charged`**.
 - **⚡ بدون ثبت‌نام — پرداخت مستقیم `$10` (تتر USDT / رمزارز) و دریافت فوری کلید API ظرف چند ثانیه** : **[everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=c2-pf-gh-fa)** (بدون کارت بانکی خارجی و بدون KYC · راهنما: [everyinfra.com/auth.md](https://everyinfra.com/auth.md))
-- **شروع مستقیم (۱۸۲ پلتفرم · ۱,۸۲۰ اندپوینت در ۱۱ دسته‌بندی شامل `Jobs & hiring` و `Business & government` · ۱۷ ابزار جستجوی AI روی `/api/v1/search` و ۶۹ اندپوینت SEO / GEO روی `/market/search-seo`)** : [دریافت کلید API در everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=c2-gh-fa-tpl-b1) · راهنمای احراز هویت ایجنت‌ها: [`everyinfra.com/auth.md`](https://everyinfra.com/auth.md) · MCP آماده: `https://api.everyinfra.com/mcp/all`
+- **شروع مستقیم (۱۸۴ پلتفرم · ۱,۸۲۰ اندپوینت در ۱۱ دسته‌بندی شامل `Jobs & hiring` و `Business & government` · ۱۷ ابزار جستجوی AI روی `/api/v1/search` و ۶۹ اندپوینت SEO / GEO روی `/market/search-seo`)** : [دریافت کلید API در everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=c2-gh-fa-tpl-b1) · راهنمای احراز هویت ایجنت‌ها: [`everyinfra.com/auth.md`](https://everyinfra.com/auth.md) · MCP آماده: `https://api.everyinfra.com/mcp/all`
 - **تست فوری خروجی JSON بدون ثبت‌نام (۵ ثانیه)** : [@SocialJsonBot در تلگرام](https://t.me/SocialJsonBot?start=c2-gh-fa-tpl-b1)
 
 ## فراخوانی مستقیم API (با پیشوند الزامی `/api` و راهنمای خودکار `401`)
@@ -64,7 +64,7 @@ cp .env.example .env
 python aiogram_no_cookie_bot.py
 ```
 
-## لینک‌های مستندات مستقیم (۱۸۲ پلتفرم · ۱,۸۲۰ اندپوینت · ۱۱ دسته‌بندی روی یک کلید API)
+## لینک‌های مستندات مستقیم (۱۸۴ پلتفرم · ۱,۸۲۰ اندپوینت · ۱۱ دسته‌بندی روی یک کلید API)
 
 - [دریافت کلید API در /app](https://everyinfra.com/en/prepaid?ref=c2-gh-fa-tpl-b1) · [راهنمای ایجنت‌ها (auth.md)](https://everyinfra.com/auth.md)
 - [YouTube API](https://everyinfra.com/en/youtube-api?ref=c2-gh-fa-tpl-b1) · [TikTok API](https://everyinfra.com/en/tiktok-api?ref=c2-gh-fa-tpl-b1) · [Douyin API](https://everyinfra.com/en/douyin-api?ref=c2-gh-fa-tpl-b1) · [Indeed API](https://everyinfra.com/en/indeed-api?ref=c2-gh-fa-tpl-b1)
@@ -76,6 +76,10 @@ python aiogram_no_cookie_bot.py
 MIT
 
 
-## Wave 26 Update (2026-12-29 · 182 Platforms / 1,844 Capabilities + 17 AI Search)
+## Wave 26 Update (2026-12-29 · 184 Platforms / 1,903 Capabilities + 17 AI Search)
 - Native sync APIs for Telegram (`$0.56/1K`), YouTube (`$0.56/1K`), Wildberries (`$0.83/1K`), Ozon (`$1.43/$14.24/1K`), and Xiaohongshu Qovia 410 failover (`note`/`search`/`comments` `$5.56/1K`) via `POST https://api.everyinfra.com/api/v1/social` · USD pay-as-you-go, USDT no-KYC, **Failed synchronous calls are not charged**.
 - [Wave 26 Benchmark Hub](https://odb-curator.github.io/scraping-captcha-tco-snippets/wave26-ozon-wb-vk-tg-yandex-182-2026.html) · [Instant $10 Prepaid Key](https://everyinfra.com/en/prepaid?ref=c2-w26-gh-fa-b1)
+
+
+## Jan 1, 2027 Update (184 Platforms / 1,903 Capabilities + 17 AI Search)
+- Google CSE sunset (`cseshift@0.1.2` + `$0.69/1K` Web Search), IPRoyal `+26%` alternative, and TikTok Comments (`$0.56/1K` vs `$9.17–$25/1K`) → [Persian Guide (Codeberg)](https://odb-curator.codeberg.page/cse2027-iproyal26-fa.html) · [AI Search](https://everyinfra.com/en/market/ai-search?ref=c2-gh-fa-1230)
