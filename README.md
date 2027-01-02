@@ -80,4 +80,4 @@ MIT
 
 
 ## Jan 1, 2027 Update (184 Platforms / 1,914 Capabilities + 17 AI Search)
-- Google CSE sunset (`cseshift@0.1.2` + `$0.69/1K` Web Search), IPRoyal `+26%` alternative, and TikTok Comments (`$0.56/1K` vs `$9.17–$25/1K`) → [Persian Guide (Codeberg)](https://odb-curator.codeberg.page/cse2027-iproyal26-fa.html) · [AI Search](https://everyinfra.com/en/market/ai-search?ref=c2-gh-fa-1230)
+- Google CSE sunset (`cseshift@0.1.2` + `$0.69/1K` Web Search), IPRoyal `+26%` alternative, and TikTok Comments (`$0.56/1K` vs `$9.17–$25/1K`) → [Persian Guide (Codeberg)](https://odb-curator.codeberg.page/fa.html) · [AI Search](https://everyinfra.com/en/market/ai-search?ref=c2-gh-fa-1230)
