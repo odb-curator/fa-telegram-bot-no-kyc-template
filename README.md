@@ -75,7 +75,7 @@ MIT
 
 
 ## Wave 26 Update (2026-12-29 · 184 Platforms / 1,914 Capabilities + 17 AI Search)
-- Native sync APIs for Telegram (`$0.56/1K`), YouTube (`$0.56/1K`), Wildberries (`$0.83/1K`), Ozon (`$1.43/$14.24/1K`), and Xiaohongshu Qovia 410 failover (`note`/`search`/`comments` `$5.56/1K`) via `POST https://api.everyinfra.com/api/v1/social` · USD pay-as-you-go, USDT no-KYC, **Failed synchronous calls are not charged**.
+- Native sync APIs for Telegram (`$0.56/1K`), YouTube (`$0.56/1K`), Wildberries (`$0.83/1K`), Ozon (`$1.43/$14.24/1K`), and Xiaohongshu HTTP 410 failover (`note`/`search`/`comments` `$5.56/1K`) via `POST https://api.everyinfra.com/api/v1/social` · USD pay-as-you-go, USDT no-KYC, **Failed synchronous calls are not charged**.
 - [Instant $10 Prepaid Key](https://everyinfra.com/en/prepaid?ref=c2-w26-gh-fa-b1) · [Codeberg Benchmark Hub](https://odb-curator.codeberg.page/fa.html)
 
 
